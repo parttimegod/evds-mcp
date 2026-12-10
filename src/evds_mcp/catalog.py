@@ -53,7 +53,8 @@ class SeriKunye:
 # İnsanın kullandığı kelimeyle verinin kullandığı kelime hep tutmuyor:
 # kimse "işsizlik" aradığında "Temel İşgücü Göstergeleri" yazmıyor.
 # Aşağıdakiler tahminle değil ölçerek eklendi -- bu sorgular sözlük
-# olmadan sıfır sonuç döndürüyordu. Genişi SONRA.md'de.
+# olmadan sıfır sonuç döndürüyordu. Başka eş anlamlılar gerekirse buraya
+# eklenir; her biri gerçek bir sorguyla denenmeli.
 ESANLAMLI = {
     "issizlik": ["isgucu", "istihdam"],
     "issiz": ["isgucu", "istihdam"],
@@ -157,7 +158,7 @@ def _sirala(adaylar, sorgu: str, limit: int):
 class Katalog:
     """Grup listesini bir kez çekip bellekte tutar.
 
-    Diske önbellek yok, süreç boyunca yaşıyor -- bkz. SONRA.md
+    Diske önbellek yok, süreç boyunca yaşıyor -- bkz. README, Roadmap
     """
 
     def __init__(self, evds: EVDS):

@@ -48,7 +48,7 @@ CREATE TABLE IF NOT EXISTS gozlem (
     tarih     DATE NOT NULL,
     -- EVDS'nin ham Tarih alanı, örn. "2020-3" ya da "01-01-2020" --
     -- biçim frekansa göre değişiyor ve client.py'nin belirttiği gibi
-    -- şu an yalnızca aylık için canlı doğrulandı (bkz. SONRA.md).
+    -- şu an yalnızca aylık için canlı doğrulandı (bkz. README, Limits).
     -- Aylık etiket ayın ilk gününe çevriliyor; günlük tarih korunuyor
     -- (bkz. depo._gozlem_tarihi). Bu normalizasyon yanlış
     -- çıkarsa ham_donem, orijinal metni geri getirip elle teşhis

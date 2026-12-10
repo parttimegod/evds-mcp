@@ -173,7 +173,7 @@ _TAKVIMSIZ_FREKANSLAR: dict[int, str] = {
     ),
     4: (
         "ayda2 (yarı aylık): EVDS'nin bu frekansta ayın hangi iki gününü "
-        "kullandığı doğrulanmış değil -- SONRA.md'nin belirttiği gibi "
+        "kullandığı doğrulanmış değil -- README'nin Limits bölümünde belirtildiği gibi "
         "frekans kodlarından canlı doğrulanan tek biçim aylık (5); "
         "tahmin etmek yanlış bir izgarayı sessizce üretme riski taşır"
     ),
@@ -493,13 +493,11 @@ class Depo:
         """Tek bir salt-okunur SQL ifadesini çalıştırır, satırları sözlük
         listesi olarak döner.
 
-        Bu, stash'te kalan postgres_cli.py'nin `query` komutundan ve
-        readonly_query'sinden Türkçeleştirilerek buraya taşındı: modülün
-        kendi amacına ("geçmiş veriyi SQL ile sorgulayabilmek", bkz.
+        Modülün amacına ("geçmiş veriyi SQL ile sorgulayabilmek", bkz.
         modül docstring'i) doğrudan hizmet eden, genel amaçlı ve
-        güvenlik açısından dikkatli bir sorgu yürütücüsü. postgres_cli.py'nin
-        geri kalanı (sync-group/fetch/coverage komutları, ayrı bir CLI
-        script'i) taşınmadı -- bkz. README'deki gerekçe.
+        güvenlik açısından dikkatli bir sorgu yürütücüsüdür. Veri çekme ve
+        senkronizasyon komutları bu pakete dahil değil; bu sınıf yalnızca
+        depolama ve sorgulama katmanıdır.
 
         Kabul edilen TEK ifade SELECT, WITH, SHOW ya da EXPLAIN ile
         başlamalı, noktalı virgülle ayrılmış ikinci bir ifade

@@ -20,7 +20,7 @@ import httpx
 # dokümanlardaki evds2.tcmb.gov.tr/service/evds/ artık arayüze yönlendiriyor.
 TABAN = "https://evds3.tcmb.gov.tr/igmevdsms-dis/"
 
-# Sadece 5 (aylık) canlı doğrulandı, gerisi dokümandan -- bkz. SONRA.md
+# Sadece 5 (aylık) canlı doğrulandı, gerisi dokümandan -- bkz. README, Limits
 FREKANS = {
     "günlük": 1,
     "işgünü": 2,
